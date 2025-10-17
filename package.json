@@ -1,0 +1,19 @@
+{
+  "name": "typescript-juice-maker",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc && cp src/index.html dist/index.html",
+    "dev": "tsc --watch",
+    "start": "live-server dist --port=3000 --open=index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "typescript": "^5.9.3"
+  }
+}
