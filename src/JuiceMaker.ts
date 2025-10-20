@@ -1,8 +1,16 @@
 "use strict";
 
-import {} from "./Juice";
+import { Ingredient, Juice } from "./Juice.js";
 
 // interface that describes the shape of an order
-export interface JuiceOrder {}
+export interface JuiceOrder {
+  name: string;
+  ingredients: Ingredient[];
+  withSugar: boolean;
+}
 
-// create the class
+export class JuiceMaker {
+  static create(order: JuiceOrder): Juice {
+    return new Juice(order.name, order.ingredients, order.withSugar);
+  }
+}
